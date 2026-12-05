@@ -347,6 +347,7 @@ Join 🚀 [**AIxFunda** free newsletter](https://aixfunda.substack.com/) to get 
 | LLMSanitize            | An open-source library for contamination detection in NLP datasets and Large Language Models (LLMs). | [Link](https://github.com/ntunlp/LLMSanitize) |
 | Annotateai             | Automatically annotate papers using LLMs. | [Link](https://github.com/neuml/annotateai) |
 | LLM Reasoner          | Make any LLM think like OpenAI o1 and DeepSeek R1. | [Link](https://github.com/harishsg993010/LLM-Reasoner) |
+| Free LLM API Hub       | Open dataset (MIT) of free-tier and trial-credit LLM API providers, each dated and sourced to the provider's docs, with a JSON API and an MCP server. | [Link](https://github.com/pacocartones/free-llm-api-hub) |
 
 
 ## ⭐️ Star History
