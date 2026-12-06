@@ -271,6 +271,7 @@ Join 🚀 [**AIxFunda** free newsletter](https://aixfunda.substack.com/) to get 
 | MLflow              | An open-source end-to-end MLOps/LLMOps Platform for tracking, evaluating, and monitoring LLM applications.     | [Link](https://github.com/mlflow/mlflow) |
 | Opik                | An open-source end-to-end LLM Development Platform which also includes LLM monitoring.          | [Link](https://github.com/comet-ml/opik) |
 | LangSmith           | Provides tools for logging, monitoring, and improving your LLM applications.                     | [Link](https://github.com/langchain-ai/langsmith-sdk) |
+| AI Cloud Status Monitor MCP | Zero-key MCP server tracking live operational status and outages across OpenAI, Anthropic, Hugging Face, and cloud AI providers. | [Link](https://github.com/theluckystrike/ai-cloud-status-monitor-mcp) |
 | Weights & Biases (W&B) | W&B provides features for tracking LLM performance.                                          | [Link](https://github.com/wandb) |
 | Helicone            | Open source LLM-Observability Platform for Developers. One-line integration for monitoring, metrics, evals, agent tracing, prompt management, playground, etc. | [Link](https://github.com/Helicone/helicone) |
 | agenttrace          | Local-first TUI and CLI for monitoring AI coding-agent traces, costs, tokens, latency, and health regressions. | [Link](https://github.com/luoyuctl/agenttrace) |
