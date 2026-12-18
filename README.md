@@ -157,6 +157,7 @@ Join 🚀 [**AIxFunda** free newsletter](https://aixfunda.substack.com/) to get 
 | Rerankers     | A lightweight unified API for various reranking models.                                                        | [Link](https://github.com/AnswerDotAI/rerankers) |
 | Vectara       | Build Agentic RAG applications.                                                                                | [Link](https://vectara.github.io/py-vectara-agentic/latest/) |
 | RapidFire AI  | Rapid AI experimentation framework for RAG and context engineering with hyperparallelized, shard-based execution and real-time interactive control. | [Link](https://github.com/RapidFireAI/rapidfireai) |
+| hSUM          | Local, offline code search CLI and read-only MCP server in Rust with content-addressed SQLite citations that reopen cited passages after file edits. | [Link](https://github.com/burkan2/hSUM) |
 
 
 ## LLM Inference
