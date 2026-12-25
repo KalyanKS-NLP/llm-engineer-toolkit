@@ -261,6 +261,7 @@ Join 🚀 [**AIxFunda** free newsletter](https://aixfunda.substack.com/) to get 
 | UQLM | A Python package for generation-time, zero-resource LLM hallucination using state-of-the-art uncertainty quantification techniques. | [Link](https://github.com/cvs-health/uqlm) |
 | ai-evaluation | Open-source LLM evaluation framework with 50+ metrics, LLM-as-Judge, guardrail scanners (jailbreak, PII, injection), and AutoEval pipelines with CI/CD support. | [Link](https://github.com/future-agi/ai-evaluation) |
 | StructEval | Benchmark and evaluation framework for LLM-generated structured outputs across 18 formats, with structural and visual evaluation. | [Link](https://github.com/TIGER-AI-Lab/StructEval) |
+| Citation Integrity Benchmark 2026 | Open MIT benchmark dataset and zero-dependency evaluator for LLM academic citation hallucination (Crossref/OpenAlex DOI resolution and author/year drift) and scholarly prose integrity. | [Link](https://github.com/lewis-hue/citation-integrity-benchmark-2026) |
 
 
 
